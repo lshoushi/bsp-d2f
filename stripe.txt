@@ -1,0 +1,198 @@
+Here are the Stripe-related customer references I found from Amazon internal sources:
+
+---
+
+## 1. Stripe / Toyota Financial Services (TFS) Case Study
+
+**Overview**: Toyota Financial Services uses Stripe as "One Platform for Global Money Movement," offering an end-to-end purchasing experience for TFS customers. TFS leverages Stripe Connect to facilitate all customer payments across multiple channels (online, dealership, Toyota app, in-vehicle) and distributes payments to Toyota entities and partners globally (AU, US, UK banks). 
+
+**Key Quote**: *"Stripe is taking the entire complexity of moving money around and solving this in a very future safe way. This is one of those partnerships that is fairly rare in technology, but it's deep."* — Tobi Lütke, CEO, Shopify (referenced in the same deck) 
+
+---
+
+## 2. Stripe Architects for Observability at Scale
+
+**Overview**: Stripe optimized its observability stack using AWS, handling massive data growth with services such as Amazon Managed Service for Prometheus and Amazon Managed Grafana. With ~3,000 engineers across 360 teams producing 500 million metrics every 10 seconds, Stripe architected a scalable monitoring solution on AWS. 
+
+---
+
+## 3. Kobalt & Stripe Success Story
+
+**Overview**: Kobalt, an independent music publisher based in New York, worked with AWS Partner Stripe to create a reliable digital platform solution for today's music business. 
+
+---
+
+## 4. Stripe + SAP on AWS — Enterprise Payments Transformation
+
+**Overview** (APN Blog, April 2026): Demonstrates how integrating Stripe with SAP on AWS modernizes enterprise payment operations. Three key use cases: 
+- **B2B Payments with SAP Digital Payments & Stripe** — e.g., **Splunk** reduced custom development timelines by 75% and automated refund processing
+- **Modern Business Models** — subscription/usage-based billing with enterprise financial system integration
+- **Data-Driven Insights** — unifying Stripe payment data with SAP business data on AWS (Amazon Redshift, Amazon Bedrock)
+
+**Impact stats**: Businesses implementing Stripe have experienced an average **11.9% increase in revenue** through improved payment acceptance. Stripe offers **99.9999% uptime reliability**. 
+
+---
+
+## 5. Stripe Connect — Retail & Marketplace Use Case
+
+**Overview**: Stripe Terminal enables retailers to manage all online and offline sales in one place with a single Stripe integration, simplifying reporting and reconciliation, and providing a unified customer view. Stripe Connect helps accept money and pay out sellers/service providers in a scalable, programmable, and compliant way, leveraging Amazon EC2, Amazon S3, and AWS Graviton. 
+
+---
+
+## AWS × Stripe Partnership Context
+
+- Stripe solutions are **100% powered by AWS** 
+- In **May 2025**, Stripe signed a **Strategic Collaboration Agreement (SCA)** with AWS 
+- AWS sellers can earn **SaaS Co-sell Benefits (SCB)** even for direct Stripe sales — a special arrangement outside standard SCB guidelines 
+- The partnership operates in a 3-stage cycle: (1) Stripe as AWS Customer → (2) Stripe × AWS Co-innovation → (3) AWS × Stripe Co-sell Motion 
+
+---
+
+Would you like me to dig deeper into any specific case study, or search for Stripe × ProServe collaboration examples specifically?
+
+Here's what I found about **Stripe × ProServe collaboration** from internal sources:
+
+---
+
+## 1. Stripe Graviton Adoption — PCSR 2023 (AMER US West)
+
+The most prominent direct collaboration between Stripe and AWS ProServe:
+
+- **Challenge**: Stripe's EC2 footprint grew **5x during the pandemic** to accommodate payment volume growth. They needed to adopt Graviton to contain costs while improving customer experience, but lacked a way to scale adoption across hundreds of workloads.
+- **Solution**: AWS ProServe deployed a team to facilitate Graviton adoption. ProServe built **automation to deploy multi-architectural pipelines**, enabling teams to seamlessly build and deploy both x86 and Graviton EC2 and container images, simplifying the task for app teams.
+- **Result**: Projected **$10M annual savings** 
+
+---
+
+## 2. Stripe × AWS Bedrock — AI Agent for Compliance (IND3300)
+
+A presentation titled *"StripeがAWS Bedrockで実現したAIエージェント活用のコンプライアンス業務革新"* documents:
+
+- **Scale**: 2,060 compliance cases processed
+- **Efficiency**: 35% improvement metric
+- **Challenge addressed**: Manual process bottlenecks in risk factor review workflows
+- **Technology**: AWS Bedrock for AI agent implementation 
+
+---
+
+## 3. Auto OEM — Stripe/SAP Integration
+
+A case study showing **Stripe payment processing integrated with SAP** on AWS for an automotive OEM (JLR):
+
+- End-to-end payment flow from buyers through Stripe to SAP BTP and SAP ERP
+- Automated reconciliation and settlement
+- Demonstrates the Stripe + SAP + AWS architecture pattern 
+
+---
+
+## 4. Stripe × AWS AgentCore (May 2026 — Latest)
+
+Stripe recently partnered with AWS to **power AgentCore payments with Privy**, enabling AI agents to process payments securely through Stripe's infrastructure 
+
+---
+
+## 5. Stripe Sessions 2025 — "Seamless Shopping: AI Agents, AWS, and Stripe"
+
+A joint session at Stripe's annual conference demonstrating how AI agents, AWS, and Stripe work together for seamless shopping experiences 
+
+---
+
+## Key Context: ProServe Japan Partner Initiative
+
+From the ProServe Japan Partner Initiative wiki, the **Co-Sell Transform Program** (launched January 2026) envisions growing ProServe business 5-10x through partner collaboration. While Stripe is not explicitly listed as an IPD partner, the framework supports collaboration with ISV partners like Stripe through the co-sell model.
+
+---
+
+## Summary
+
+| Engagement | Type | Key Outcome |
+|---|---|---|
+| Stripe Graviton Adoption | ProServe direct delivery | $10M/year savings |
+| Stripe AI Compliance (Bedrock) | Technology collaboration | 35% efficiency gain, 2,060 cases |
+| Auto OEM Stripe/SAP | Architecture pattern | Payment-ERP integration |
+| AWS AgentCore + Stripe Privy | Product partnership | AI agent payments |
+| Stripe Sessions (AI Agents) | Joint go-to-market | Thought leadership |
+
+Would you like me to dig deeper into any specific engagement, or explore how these references could apply to the BSP project context?
+
+
+
+Here's a consolidated summary of all Stripe-related findings from our conversation:
+
+---
+
+## Stripe Research Summary
+
+### I. AWS × Stripe Partnership Overview
+
+| Item | Detail |
+|------|--------|
+| Relationship | Stripe solutions are 100% powered by AWS |
+| SCA | Strategic Collaboration Agreement signed May 2025 |
+| Co-sell | AWS sellers can earn SaaS Co-sell Benefits (SCB) even for direct Stripe sales |
+| Partnership cycle | (1) Stripe as AWS Customer → (2) Co-innovation → (3) Co-sell Motion |
+| MACH Alliance | Stripe is listed as a partner in Mindcurv's MACH Accelerator on AWS Marketplace |
+
+---
+
+### II. Customer References
+
+| # | Customer / Case | Summary |
+|---|----------------|---------|
+| 1 | **Toyota Financial Services** | "One Platform for Global Money Movement" — Stripe Connect for multi-channel payments (online, dealership, app, in-vehicle), global distribution to Toyota entities |
+| 2 | **Splunk** (Stripe + SAP) | Reduced custom development timelines by 75%, automated refund processing via B2B Payments with SAP Digital Payments & Stripe |
+| 3 | **Kobalt** (Music) | AWS Partner Stripe used to create a reliable digital platform for music publishing royalty collection |
+| 4 | **Auto OEM (JLR)** | Stripe payment processing integrated with SAP BTP/ERP — automated reconciliation and settlement |
+
+---
+
+### III. Stripe × ProServe Collaboration
+
+| # | Engagement | Type | Key Outcome |
+|---|-----------|------|-------------|
+| 1 | **Stripe Graviton Adoption** (PCSR 2023) | ProServe direct delivery | EC2 footprint grew 5x; ProServe built multi-arch pipeline automation; projected **$10M/year savings** |
+| 2 | **Stripe AI Compliance (Bedrock)** | Technology collaboration | 2,060 compliance cases processed; **35% efficiency improvement** |
+| 3 | **Auto OEM Stripe/SAP** | Architecture pattern | End-to-end payment-ERP integration |
+| 4 | **AWS AgentCore + Stripe Privy** (May 2026) | Product partnership | AI agents process payments via Stripe |
+| 5 | **Stripe Sessions 2025** | Joint go-to-market | "Seamless Shopping: AI Agents, AWS, and Stripe" |
+
+---
+
+### IV. Stripe Technical Capabilities (Relevant to BSP)
+
+| Capability | Description |
+|-----------|-------------|
+| **Stripe Connect** | Accept money and pay out sellers/service providers — scalable, programmable, compliant |
+| **Stripe Terminal** | Unified online + offline (OMO) sales in one integration |
+| **Stripe Billing** | Subscription/usage-based billing with enterprise system integration |
+| **Stripe Data Pipeline** | Unify payment data with business data (Amazon Redshift, Bedrock) |
+| **Stripe Identity** | Online identity verification |
+| **Impact stat** | Average **11.9% revenue increase** through improved payment acceptance; **99.9999% uptime** |
+
+---
+
+### V. Relevance to BSP (Bandai Spirits) Project
+
+Based on the Slack channel discussion (5/11 customer MTG), BSP's new direction centers on **"決済 (payments)"** as the core:
+
+| BSP Need | Stripe Alignment |
+|----------|-----------------|
+| BNID 3.0 — 決済情報 as primary pillar | Stripe Connect + Terminal (OMO) |
+| 120万 unique paying users, GMV ¥100B | Stripe's scale (500M metrics/10s) and 99.9999% uptime |
+| Fan engagement across channels | Stripe Connect multi-channel distribution (Toyota TFS pattern) |
+| MACH-based composable architecture | Stripe is API-first, headless — native MACH component |
+| AI/Agent integration | AWS AgentCore + Stripe Privy (latest May 2026) |
+| Data-driven insights from payment data | Stripe Data Pipeline + AWS Redshift/Bedrock |
+
+---
+
+### VI. Open Items / Next Steps (from Slack)
+
+- 門屋さんが **ProServe × Stripe 連携のグローバル事例** を追加調査依頼中
+- 5/14 に BSP が Stripe 社を訪問予定
+- 提案書に「決済中心」の新方針を反映する修正が必要
+
+---
+
+Would you like me to create a downloadable document (Word/PowerPoint) from this summary, or investigate any specific area further?
+
